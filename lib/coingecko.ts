@@ -1,10 +1,11 @@
 import { AssetId, AssetQuote } from "./types";
 
-const COINGECKO_IDS: AssetId[] = ["bitcoin", "ethereum", "solana"];
+const COINGECKO_IDS: AssetId[] = ["bitcoin", "ethereum", "solana", "dogecoin"]
 const SYMBOLS: Record<AssetId, string> = {
   bitcoin: "BTC",
   ethereum: "ETH",
   solana: "SOL",
+  dogecoin: "DOGE",
 };
 
 // Free-tier CoinGecko allows ~10-30 req/min depending on the day.

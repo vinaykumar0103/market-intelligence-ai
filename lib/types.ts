@@ -1,4 +1,4 @@
-export type AssetId = "bitcoin" | "ethereum" | "solana";
+export type AssetId = "bitcoin" | "ethereum" | "solana" | "dogecoin";
 
 export interface AssetQuote {
   id: AssetId;
